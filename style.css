@@ -1,0 +1,91 @@
+/* 
+Final Project
+ Sebastian Grafenstein-Kinzel 10/26
+*/
+
+body {
+      font-family: Arial, sans-serif;
+      background-color: rgba(220, 231, 247, 0.4);
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+h1 {
+	color: red;
+}
+
+
+#HomeBtn {
+	width: 500px;
+	height: 30px;
+	border-radius: 20px;
+	background-color: #772aeb;
+	color: white;
+}
+/*==========navigation============== */
+
+    nav {
+      background-color: #393ea3;
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+/* default navigation */
+    nav button {
+      background-color: #772aeb;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 5px;
+    }
+
+/* navigation button hover style */
+    nav button:hover {
+      background-color: #292929;
+    }
+
+/* active page button */
+    nav button.active {
+      background-color: #292929;
+    }
+
+div {
+    text-align: left;
+}
+
+/*==========content============== */
+    .page {
+		display: none;
+		opacity: 0;
+	  transition: display 0.8s ease, opacity 0.8s ease;
+      padding: 20px;
+    }
+
+    .page.active {
+		opacity:1;
+        display: block;
+	    @starting-style {
+		   opacity:0;
+	  }
+    }
+
+	.int {
+		opacity: 0;
+		transition: opacity 0.4s ease;
+	}
+	
+	.int.show {
+		display:block;
+		opacity: 1;
+	}
+	
+	#Home:hover {
+      background-color: #292929;
+    }
+
+	
