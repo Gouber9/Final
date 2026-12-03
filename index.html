@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!--
+JavaScript demo site 
+one page  JavaScript site 
+sebastian grafenstein-kinzel 10/26
+
+
+credits or additional comments
+// -->
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Page Navigation</title>
+ <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <button data-page="home" class="active">Home</button>
+    <button data-page="about">Second Page</button>
+    <button data-page="examples">Third Page</button>
+  </nav>
+
+  <div id="home" class="page active">
+    <h1>Semester Final Project</h1>
+	<p>This page will be about my semester final</p>
+	<button onclick="showHide()" type="button" id="HomeBtn" aria-pressed = "false" >Interactivity</button> 
+	<p class="int">HEllo World</p>
+  </div>
+
+  <div id="about" class="page">
+    <h1>About</h1>
+    <p>Give some background about the topic. </p>
+  </div>
+
+  <div id="examples" class="page">
+    <h1>Examples</h1>
+    <p>Show some examples</p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
