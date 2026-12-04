@@ -4,88 +4,91 @@ Final Project
 */
 
 body {
-      font-family: Arial, sans-serif;
-      background-color: rgba(220, 231, 247, 0.4);
-      text-align: center;
-      margin: 0;
-      padding: 0;
-    }
+  font-family: Arial, sans-serif;
+  background-color: rgba(220, 231, 247, 0.4);
+  margin: 0;
+  padding: 0;
+  transition: opacity 0.8s, ease;
 
-h1 {
-	color: red;
+  @starting-style {
+    opacity: 0;
+  }
 }
-
-
-#HomeBtn {
-	width: 500px;
-	height: 30px;
-	border-radius: 20px;
-	background-color: #772aeb;
-	color: white;
-}
-/*==========navigation============== */
-
-    nav {
-      background-color: #393ea3;
-      padding: 10px 0;
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-    }
-
-/* default navigation */
-    nav button {
-      background-color: #772aeb;
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      cursor: pointer;
-      font-size: 16px;
-      border-radius: 5px;
-    }
-
-/* navigation button hover style */
-    nav button:hover {
-      background-color: #292929;
-    }
-
-/* active page button */
-    nav button.active {
-      background-color: #292929;
-    }
 
 div {
-    text-align: left;
+  padding: 20px;
 }
 
-/*==========content============== */
-    .page {
-		display: none;
-		opacity: 0;
-	  transition: display 0.8s ease, opacity 0.8s ease;
-      padding: 20px;
-    }
+h1 {
+  color: rgb(43, 43, 43);
+}
 
-    .page.active {
-		opacity:1;
-        display: block;
-	    @starting-style {
-		   opacity:0;
-	  }
-    }
+p {
+  color: #333333;
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 1.5em 0;
+}
 
-	.int {
-		opacity: 0;
-		transition: opacity 0.4s ease;
-	}
-	
-	.int.show {
-		display:block;
-		opacity: 1;
-	}
-	
-	#Home:hover {
-      background-color: #292929;
-    }
+nav {
+  background-color: #393ea3;
+  padding: 5px 0;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
 
-	
+nav button {
+  background-color: #772aeb;
+  color: white;
+  border: none;
+  padding: 10px 13px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+nav button:hover {
+  background-color: #292929;
+}
+
+nav button.active {
+  background-color: #292929;
+}
+
+
+.page {
+  display: none;
+  opacity: 0;
+  transition: display 0.8s ease, opacity 0.8s ease;
+  padding: 20px;
+}
+
+.page.active {
+  opacity: 1;
+  display: block;
+
+  @starting-style {
+    opacity: 0;
+  }
+  
+}
+
+.int {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.int.show {
+  display: block;
+  opacity: 1;
+}
+
+#HomeBtn {
+  width: 500px;
+  height: 30px;
+  border-radius: 20px;
+  background-color: #772aeb;
+  color: white;
+}
