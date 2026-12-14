@@ -2,7 +2,7 @@ if ("scrollRestoration" in history) {
   history.scrollRestoration = "manual";
 }
 window.addEventListener("load", () => {
-    window.scrollTo(0, 0);
+  window.scrollTo(0, 0);
 });
 
 const buttons = document.querySelectorAll("nav button");
@@ -48,10 +48,16 @@ document.querySelectorAll("input[name='MultiChoice']").forEach(input => {
 
 const img = document.getElementById("Confused");
 img.addEventListener("click", () => {
-  showHide();
+  Interactivity.classList.toggle("show");
 });
 
-const Clickme = document.getElementById("Clickme");
+const HowButton = document.getElementById("HowCanI");
+const Votes = document.getElementById("Vote");
+HowButton.addEventListener("click", () => {
+  Votes.classList.toggle("show");
+  document.getElementById("Vote2").classList.toggle("show");
+});
+
 const IntHover = document.querySelector(".clickme");
 img.addEventListener("mouseenter", () => {
   IntHover.classList.add("on");
@@ -59,3 +65,4 @@ img.addEventListener("mouseenter", () => {
 img.addEventListener("mouseleave", () => {
   IntHover.classList.remove("on");
 });
+
